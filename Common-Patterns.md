@@ -1,4 +1,4 @@
-### SQL Function
+### SQL operator
 Structure:
 - `Array`
   - first element - `Symbol` that begins from _ - `:_nullif`
@@ -8,7 +8,7 @@ Structure:
 [:_count, [:_nullif, :row, [:_params, 'mrgl']]] # TODO: param?
 # => ['COUNT(NULLIF(row, $1))', ['mrgl']]
 ```  
-[Detailed Functions description](#TODO).
+[Detailed Operators description](https://github.com/Aeonax/terrazine/wiki/SQL-Operators-List).
 
 ### Columns
 Possible structures:
@@ -19,7 +19,7 @@ Possible structures:
 - `Hash`
   - key - table alias||name
   - value - [columns](#columns)
-- [SQL function](#sql-function)
+- [SQL operator](#sql-operator)
 - [Sub Query](#sub-query)
 - `Array` - holder of any possible structures  
 ```ruby
@@ -31,7 +31,7 @@ Possible structures:
 ### Tables
 Possible structures:
 - `String` || `Symbol`
-- [SQL function](#sql-function)
+- [SQL operator](#sql-operator)
 - `Array`
   - if there is no `Array` inside it will be joined `structure.join ' '`
   - `Array` with any tables structure.  
