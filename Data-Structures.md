@@ -1,3 +1,5 @@
+You can take a look on more detailed examples in `spec/constructor_spec.rb`
+
 ### [With](https://github.com/Aeonax/terrazine/wiki/WITH)
 ```ruby
 with: [:alias_name, { select: true, from: :users}]
