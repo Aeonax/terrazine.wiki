@@ -2,7 +2,7 @@
 Possible structures:
 - [columns](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#columns)
 - [sub querry](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#sub-query)
-- [SQL function](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#sql-function)
+- [SQL operator](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#sql-operator)
 - `Array` with combination of possible structures.  
 
 ```ruby
