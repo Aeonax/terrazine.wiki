@@ -1,6 +1,6 @@
 Possible structures:
 - [table representation](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#tables)
-- [SQL functions](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#sql-functions)
+- [SQL operators](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#sql-operator)
 - `Array` with combination of possible structures.  
 ```ruby
 from: 'table_name table_alias' || :table_name
