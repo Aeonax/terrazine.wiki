@@ -1,6 +1,6 @@
 Possible structures:
 - `String`, `Symbol` just insert it in `"ORDER BY #{structure} "`
-- [SQL function](#sql-function)
+- [SQL function](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#sql-function)
 - `Hash`
   - key - previsious possible structures.
   - value - options representation
