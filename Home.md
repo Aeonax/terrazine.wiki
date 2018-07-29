@@ -7,7 +7,7 @@ SQL described by data structures. You can build data structures with the help of
 ##### Data structures
 - [Common structures](https://github.com/Aeonax/terrazine/wiki/Common-Patterns)
 - With
-- Select
+- [Select](https://github.com/Aeonax/terrazine/wiki/SELECT)
 - From
 - Join
 - Where
