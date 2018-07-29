@@ -1,9 +1,9 @@
 Possible structures:
 - `String` - just passed in to `JOIN #{structure} `
 - `Array` with values(same order):
-  - [table representation](#tables)
+  - [table representation](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#tables)
   - `Hash`
-    - `:on` - [conditions](#conditions)
+    - `:on` - [conditions](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#conditions)
     - `:option` - optional - contains `Symbol` or `String` of join type... rename to type?
 - `Array` with combination of possible structures.  
 ```ruby
