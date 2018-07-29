@@ -18,7 +18,7 @@ You can access from it:
 - `fields` - response fields from db
 - `field_name` - field value from first row  
 - `options` - passed in `send_request` options.
-Methods `each`, `each_with_index`, `first`, `last`, `map`, `count`, `present?`, `empty?` delegating to the `rows`.
+Methods `each`, `each_with_index`, `first`, `last`, `map`, `count`, `present?` delegating to the `rows`.
 Method `index` delegating to the `fields`.  
 ```ruby
 result.rows          # => [<Row..>, <Row..>]
