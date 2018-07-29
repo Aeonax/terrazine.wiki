@@ -12,7 +12,7 @@ SQL described by data structures. You can build data structures with the help of
 - [Join](https://github.com/Aeonax/terrazine/wiki/JOIN)
 - [Where](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#conditions)
 - [Order](https://github.com/Aeonax/terrazine/wiki/ORDER)  
-[All data structures](https://github.com/Aeonax/terrazine/wiki/Data-Structures)
+- [Another clauses](https://github.com/Aeonax/terrazine/wiki/Data-Structures#not-mentioned-at-home-page)
 ##### Constructor
 You can initialize constructor by `Terrazine.new_constructor(structure = {})`
 Now it under development and have only several methods, some of them just rewrite structure without merging it.
