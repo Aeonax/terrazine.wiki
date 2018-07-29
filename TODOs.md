@@ -25,3 +25,6 @@
 ## Documentation
 - Insert
 - Update
+
+## SQL Functions
+- Meditate over it
