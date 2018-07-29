@@ -4,7 +4,7 @@ Terrazine is not just parser of data structures in to SQL. It provides tools for
 ### Building SQL
 SQL described by data structures. You can build data structures with the help of Constructor, that provides methods like `select`, `join`, `with` and so on. In future I would add helper methods for structures building.
 
-##### Data structures
+##### [Data structures](https://github.com/Aeonax/terrazine/wiki/Data-Structures)
 - [Common structures](https://github.com/Aeonax/terrazine/wiki/Common-Patterns)
 - [With](https://github.com/Aeonax/terrazine/wiki/WITH)
 - [Select](https://github.com/Aeonax/terrazine/wiki/SELECT)
@@ -13,7 +13,7 @@ SQL described by data structures. You can build data structures with the help of
 - [Where](https://github.com/Aeonax/terrazine/wiki/Common-Patterns#conditions)
 - [Order](https://github.com/Aeonax/terrazine/wiki/ORDER)  
 - [Another clauses](https://github.com/Aeonax/terrazine/wiki/Data-Structures#not-mentioned-at-home-page)
-##### Constructor
+##### [Constructor](https://github.com/Aeonax/terrazine/wiki/Constructor)
 You can initialize constructor by `Terrazine.new_constructor(structure = {})`
 Now it under development and have only several methods, some of them just rewrite structure without merging it.
 - Select
