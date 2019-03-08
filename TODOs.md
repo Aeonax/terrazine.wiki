@@ -21,6 +21,7 @@
 ### Presenter
 - Presenter crashes if it facing not existing value in result.
 - :delete keys option
+- WTF!? `:types` doesn't support lambdas or objects and doesn't contain full list of PG type maps-_-
 
 ## Documentation
 - Insert
